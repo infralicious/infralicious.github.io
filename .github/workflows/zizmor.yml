@@ -8,7 +8,7 @@ on:
     branches: [main]
 jobs:
   zizmor:
-    uses: infralicious/.github/.github/workflows/zizmor-reusable.yml@main
+    uses: infralicious/.github/.github/workflows/zizmor-reusable.yml@2d8a5abc99cc8b797b957b32fefafec03fa1c7c1 # main
     permissions:
       contents: read
       security-events: write
